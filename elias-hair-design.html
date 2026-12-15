@@ -1,0 +1,2159 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elias Hair Design — Beleza sob medida em Dourados, MS</title>
+<meta name="description" content="Corte, coloração, mechas, tratamentos, penteados e barbearia na Elias Hair Design, em Dourados, MS. Atendimento com hora marcada, técnica e acabamento impecável.">
+<meta name="theme-color" content="#11194a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Elias Hair Design — Beleza sob medida">
+<meta property="og:description" content="Cortes autorais, cor sob medida e cuidado de verdade. Agende seu horário na Elias Hair Design, Dourados/MS.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d2a7c'/%3E%3Crect x='7' y='7' width='50' height='50' rx='9' fill='none' stroke='%23c7d2e2' stroke-opacity='.55'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' fill='%23e9eef6' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   ELIAS HAIR DESIGN — site one-page
+   Paleta: azul royal da logo (#192464) em versao mais clara, prata e branco
+   ============================================================ */
+
+:root{
+  --bg:#11194a;
+  --bg-soft:#182262;
+  --navy:#1d2a7c;
+  --navy-2:#213197;
+  --navy-3:#2438bc;
+
+  --blue:#4a6ff7;
+  --blue-2:#748ffb;
+  --blue-soft:rgba(74,111,247,.16);
+  --blue-line:rgba(116,143,251,.34);
+
+  --silver:#c7d2e2;
+  --silver-2:#eef3fa;
+  --steel:#a3b4d4;
+  --white:#ffffff;
+
+  --text:#e9eff8;
+  --muted:#a9bcd9;
+  --muted-2:#ffffff;
+
+  --line:rgba(148,168,240,.15);
+  --line-2:rgba(164,184,246,.27);
+
+  --grad-silver:linear-gradient(103deg,#ffffff 0%,#e6edf7 18%,#a9b9cf 42%,#f6f9fd 66%,#c4d0e1 100%);
+  --grad-blue:linear-gradient(135deg,#4a6ff7 0%,#2c44c4 52%,#1d2a7c 100%);
+
+  --serif:'Bodoni Moda', Georgia, 'Times New Roman', serif;
+  --sans:'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --pad:clamp(20px, 5vw, 64px);
+  --max:1240px;
+  --ease:cubic-bezier(.19,1,.22,1);
+  --ease-soft:cubic-bezier(.4,.01,.2,1);
+  --header-h:78px;
+  --radius:18px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{
+  -webkit-text-size-adjust:100%;
+  scroll-behavior:smooth;
+  scroll-padding-top:calc(var(--header-h) + 18px);
+  overflow-x:clip;
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--sans);
+  font-weight:300;
+  font-size:16.5px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+  color-scheme:dark;
+}
+body.menu-open,body.lightbox-open{overflow:hidden}
+
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+::selection{background:rgba(74,111,247,.45);color:#fff}
+
+:focus-visible{
+  outline:2px solid var(--blue-2);
+  outline-offset:3px;
+  border-radius:4px;
+}
+
+.shell{
+  width:min(calc(100% - 2 * var(--pad)), var(--max));
+  margin-inline:auto;
+}
+
+.skip{
+  position:fixed;left:16px;top:-70px;z-index:200;
+  background:var(--silver-2);color:#08101f;
+  padding:10px 18px;border-radius:8px;font-size:.85rem;letter-spacing:.06em;
+  transition:top .3s var(--ease-soft);
+}
+.skip:focus{top:14px}
+
+/* textura sutil de grão sobre toda a página */
+body::after{
+  content:"";
+  position:fixed;inset:0;z-index:1;pointer-events:none;
+  opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
+}
+
+/* ---------- tipografia de seção ---------- */
+.eyebrow{
+  display:flex;align-items:center;gap:14px;
+  margin:0 0 22px;
+  font-size:.7rem;font-weight:400;
+  letter-spacing:.34em;text-transform:uppercase;
+  color:var(--silver);
+}
+.eyebrow::before{
+  content:"";width:34px;height:1px;flex:none;
+  background:linear-gradient(90deg,var(--blue-2),rgba(116,143,251,0));
+}
+.section-title{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:clamp(2.15rem, 4.6vw, 3.9rem);
+  line-height:1.06;
+  letter-spacing:-.015em;
+  color:var(--silver-2);
+}
+.section-title em{
+  font-style:italic;
+  font-weight:400;
+  background:var(--grad-silver);
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;
+}
+.section-lead{
+  margin:22px 0 0;
+  max-width:56ch;
+  color:var(--muted);
+  font-size:1.02rem;
+}
+p,blockquote{text-wrap:pretty}
+.grad-text{
+  background:var(--grad-silver);
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;
+}
+
+/* ---------- botões ---------- */
+.btn{
+  --btn-bg:transparent;
+  position:relative;
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  padding:16px 30px;
+  border:1px solid transparent;
+  border-radius:999px;
+  font-size:.78rem;font-weight:500;
+  letter-spacing:.2em;text-transform:uppercase;
+  cursor:pointer;
+  transition:transform .5s var(--ease), box-shadow .5s var(--ease), background-color .4s, color .4s, border-color .4s;
+  isolation:isolate;
+}
+.btn svg{width:15px;height:15px;flex:none;transition:transform .5s var(--ease)}
+.btn-primary{
+  background:var(--grad-silver);
+  color:#071021;
+  box-shadow:0 10px 34px -16px rgba(180,205,255,.55), inset 0 1px 0 rgba(255,255,255,.7);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 44px -14px rgba(120,165,255,.6), inset 0 1px 0 rgba(255,255,255,.8)}
+.btn-ghost{
+  border-color:var(--line-2);
+  color:var(--silver-2);
+  background:rgba(255,255,255,.015);
+}
+.btn-ghost:hover{border-color:var(--blue-line);background:var(--blue-soft);transform:translateY(-2px)}
+.btn:hover svg{transform:translateX(4px)}
+.btn:active{transform:translateY(0)}
+
+/* ---------- header ---------- */
+.progress{
+  position:fixed;top:0;left:0;z-index:120;
+  height:2px;width:0%;
+  background:linear-gradient(90deg,var(--blue),#c7d2e2 55%,#fff);
+  box-shadow:0 0 12px rgba(116,143,251,.6);
+  transition:width .1s linear;
+}
+.site-header{
+  position:fixed;inset:0 0 auto;z-index:100;
+  height:var(--header-h);
+  display:flex;align-items:center;
+  border-bottom:1px solid transparent;
+  transition:background-color .5s var(--ease-soft), border-color .5s, backdrop-filter .5s, height .4s;
+}
+.site-header.is-scrolled{
+  height:66px;
+  background:rgba(5,9,17,.82);
+  -webkit-backdrop-filter:blur(18px) saturate(130%);
+  backdrop-filter:blur(18px) saturate(130%);
+  border-bottom-color:var(--line);
+}
+.header-inner{
+  width:min(calc(100% - 2 * var(--pad)), var(--max));
+  margin-inline:auto;
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+}
+.brand{display:inline-flex;align-items:center;gap:13px;line-height:1}
+.brand-mark{
+  width:104px;height:44px;flex:none;
+  overflow:hidden;
+  border:1px solid var(--line-2);
+  border-radius:8px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14);
+  transition:border-color .4s, box-shadow .4s;
+}
+.brand-mark img{width:100%;height:100%;object-fit:cover;display:block}
+.brand:hover .brand-mark{border-color:var(--blue-line);box-shadow:0 0 0 4px rgba(74,111,247,.08), inset 0 1px 0 rgba(255,255,255,.2)}
+.brand-word{display:flex;flex-direction:column;gap:4px}
+.brand-word b{
+  font-family:var(--serif);font-weight:400;
+  font-size:1.02rem;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--silver-2);
+}
+.brand-word small{
+  font-size:.56rem;letter-spacing:.42em;text-transform:uppercase;
+  color:var(--muted-2);
+}
+.nav{display:flex;align-items:center;gap:34px}
+.nav a{
+  position:relative;
+  font-size:.73rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--muted);
+  padding:6px 0;
+  transition:color .3s;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;bottom:0;
+  width:100%;height:1px;
+  background:var(--grad-silver);
+  transform:scaleX(0);transform-origin:right;
+  transition:transform .5s var(--ease);
+}
+.nav a:hover,.nav a.is-active{color:var(--silver-2)}
+.nav a:hover::after,.nav a.is-active::after{transform:scaleX(1);transform-origin:left}
+.header-cta{display:flex;align-items:center;gap:14px}
+.header-cta .btn{padding:12px 22px;font-size:.68rem}
+.header-social{display:flex;align-items:center;gap:10px}
+.social-btn{width:40px;height:40px;flex:none;display:grid;place-items:center;border:1px solid var(--line-2);border-radius:50%;color:var(--muted);background:rgba(255,255,255,.02);transition:color .3s,border-color .3s,background-color .3s,transform .3s}
+.social-btn svg{width:18px;height:18px}
+.social-btn:hover{color:#fff;border-color:var(--blue-line);background:var(--blue-soft);transform:translateY(-2px)}
+
+.burger{
+  display:none;
+  width:46px;height:46px;
+  border:1px solid var(--line-2);border-radius:12px;
+  background:rgba(255,255,255,.02);
+  padding:0;cursor:pointer;
+  align-items:center;justify-content:center;
+  flex-direction:column;gap:5px;
+}
+.burger span{
+  display:block;width:18px;height:1.5px;background:var(--silver-2);
+  transition:transform .45s var(--ease), opacity .3s;
+}
+.burger.is-open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.burger.is-open span:nth-child(2){opacity:0}
+.burger.is-open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+/* ---------- menu mobile ---------- */
+.mobile-menu{
+  position:fixed;inset:0;z-index:90;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:calc(var(--header-h) + 20px) var(--pad) 34px;
+  background:
+    radial-gradient(120% 80% at 80% 0%, rgba(74,111,247,.16), transparent 60%),
+    rgba(17,25,74,.98);
+  -webkit-backdrop-filter:blur(20px);
+  backdrop-filter:blur(20px);
+  opacity:0;visibility:hidden;
+  transition:opacity .5s var(--ease-soft), visibility .5s;
+}
+.mobile-menu.is-open{opacity:1;visibility:visible}
+.mobile-menu nav{display:flex;flex-direction:column;gap:4px}
+.mobile-menu a.m-link{
+  font-family:var(--serif);
+  font-size:clamp(1.9rem, 8vw, 2.8rem);
+  font-weight:400;letter-spacing:-.01em;
+  color:var(--silver-2);
+  padding:9px 0;
+  display:flex;align-items:baseline;gap:16px;
+  border-bottom:1px solid rgba(176,200,236,.08);
+  transform:translateY(14px);opacity:0;
+  transition:transform .6s var(--ease), opacity .6s var(--ease), color .3s;
+}
+.mobile-menu a.m-link i{
+  font-family:var(--sans);font-style:normal;
+  font-size:.6rem;letter-spacing:.22em;color:var(--blue-2);
+}
+.mobile-menu a.m-link:hover{color:#fff}
+.mobile-menu.is-open a.m-link{transform:none;opacity:1}
+.mobile-menu .m-foot{
+  margin-top:auto;padding-top:28px;
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+  flex-wrap:wrap;
+  color:var(--muted);font-size:.78rem;letter-spacing:.12em;
+  transform:translateY(14px);opacity:0;
+  transition:transform .7s var(--ease) .15s, opacity .7s var(--ease) .15s;
+}
+.mobile-menu.is-open .m-foot{transform:none;opacity:1}
+.mobile-menu .m-foot a{color:var(--silver)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  min-height:100svh;
+  display:flex;align-items:center;
+  padding:calc(var(--header-h) + 60px) 0 80px;
+  overflow:hidden;
+  isolation:isolate;
+}
+.hero-media{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.hero-img{
+  width:100%;height:100%;object-fit:cover;object-position:center 62%;
+  filter:grayscale(1) contrast(1.04) brightness(.86);
+  transform:scale(1.06);
+  will-change:transform;
+}
+.hero-media::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(90% 70% at 78% 18%, rgba(74,111,247,.38), transparent 55%),
+    radial-gradient(70% 60% at 8% 90%, rgba(90,120,190,.16), transparent 60%),
+    linear-gradient(180deg, rgba(17,25,74,.86) 0%, rgba(17,25,74,.62) 34%, rgba(17,25,74,.78) 74%, var(--bg) 100%),
+    linear-gradient(95deg, rgba(17,25,74,.94) 0%, rgba(17,25,74,.55) 48%, rgba(17,25,74,.18) 100%);
+}
+.hero::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:150px;z-index:-1;
+  background:linear-gradient(180deg,transparent,var(--bg));
+}
+.hero-grid-lines{
+  position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.35;
+  background-image:
+    linear-gradient(90deg, rgba(170,196,235,.07) 1px, transparent 1px);
+  background-size:calc(100% / 4) 100%;
+  mask-image:linear-gradient(180deg, transparent, #000 25%, #000 70%, transparent);
+  -webkit-mask-image:linear-gradient(180deg, transparent, #000 25%, #000 70%, transparent);
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:flex;align-items:flex-end;justify-content:space-between;gap:40px;
+  width:min(calc(100% - 2 * var(--pad)), var(--max));
+  margin-inline:auto;
+}
+.hero-copy{max-width:800px}
+.hero .eyebrow{color:var(--silver);margin-bottom:26px;opacity:.92}
+.hero-title{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:clamp(4.1rem, 13.5vw, 10.5rem);
+  line-height:.84;
+  letter-spacing:-.035em;
+}
+.hero-title .hero-name{
+  display:block;
+  background:var(--grad-silver);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  text-shadow:0 0 60px rgba(160,195,255,.12);
+}
+.hero-title .hero-sub{
+  display:block;
+  margin-top:.12em;
+  font-style:italic;
+  font-size:.44em;
+  line-height:1;
+  letter-spacing:.015em;
+  color:rgba(238,243,250,.94);
+}
+.hero-lead{
+  margin:30px 0 0;
+  max-width:46ch;
+  color:var(--muted);
+  font-size:clamp(.98rem, 1.5vw, 1.08rem);
+  line-height:1.85;
+}
+.hero-lead strong{color:var(--silver-2);font-weight:400}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.hero-meta{
+  display:flex;flex-wrap:wrap;gap:10px 28px;
+  margin:42px 0 0;padding:22px 0 0;
+  list-style:none;
+  border-top:1px solid rgba(196,216,246,.16);
+  max-width:620px;
+  font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted-2);
+}
+.hero-meta li{display:flex;align-items:center;gap:9px}
+.hero-meta svg{width:14px;height:14px;color:var(--blue-2);flex:none}
+
+/* selo giratório */
+.hero-seal{
+  flex:none;
+  position:relative;
+  width:168px;height:168px;
+  margin-bottom:10px;
+  display:grid;place-items:center;
+  color:var(--silver);
+  opacity:.9;
+}
+.hero-seal .ring{position:absolute;inset:0;animation:spin 34s linear infinite}
+.hero-seal .ring text{
+  font-family:var(--sans);
+  font-size:8.4px;letter-spacing:.42em;
+  fill:var(--silver);
+  text-transform:uppercase;
+}
+.hero-seal .core{
+  width:76px;height:76px;border-radius:50%;
+  border:1px solid rgba(196,216,246,.3);
+  display:grid;place-items:center;
+  background:radial-gradient(circle at 30% 25%, rgba(255,255,255,.12), rgba(255,255,255,.01));
+  box-shadow:0 0 40px rgba(74,111,247,.18), inset 0 1px 0 rgba(255,255,255,.15);
+  font-family:var(--serif);font-size:1.7rem;color:var(--silver-2);
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.scroll-cue{
+  position:absolute;left:50%;bottom:30px;transform:translateX(-50%);
+  z-index:3;
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+  font-size:.6rem;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--muted-2);
+}
+.scroll-cue .line{
+  position:relative;width:1px;height:54px;
+  background:rgba(196,216,246,.16);overflow:hidden;
+}
+.scroll-cue .line::after{
+  content:"";position:absolute;left:0;top:0;width:100%;height:42%;
+  background:linear-gradient(180deg,transparent,var(--silver-2));
+  animation:cue 2.4s var(--ease-soft) infinite;
+}
+@keyframes cue{0%{transform:translateY(-120%)}55%,100%{transform:translateY(260%)}}
+
+/* ---------- faixa marquee ---------- */
+.marquee{
+  position:relative;
+  padding:20px 0;
+  border-block:1px solid var(--line);
+  background:linear-gradient(90deg,rgba(74,111,247,.05),rgba(255,255,255,.015) 50%,rgba(74,111,247,.05));
+  overflow:hidden;
+  display:flex;
+  mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+}
+.marquee-track{
+  display:flex;flex:none;align-items:center;
+  animation:marquee 46s linear infinite;
+  will-change:transform;
+}
+.marquee-group{
+  display:flex;flex:none;align-items:center;gap:34px;
+  padding-right:34px;
+}
+.marquee-logo{
+  height:52px;width:auto;flex:none;
+  border-radius:6px;border:1px solid var(--line-2);
+}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee span{
+  font-family:var(--serif);
+  font-size:clamp(1rem, 1.6vw, 1.22rem);
+  font-style:italic;
+  letter-spacing:.08em;
+  color:#d4af37;
+  white-space:nowrap;
+}
+.marquee i{
+  width:5px;height:5px;flex:none;border-radius:50%;
+  background:var(--blue-2);opacity:.8;
+  box-shadow:0 0 12px rgba(116,143,251,.9);
+}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- sobre ---------- */
+.about{position:relative;overflow:hidden;padding:clamp(80px, 11vw, 140px) 0 clamp(70px, 9vw, 120px)}
+.about::before{
+  content:"";position:absolute;top:-8%;right:-10%;width:52vw;height:52vw;
+  background:radial-gradient(circle, rgba(74,111,247,.13), transparent 62%);
+  pointer-events:none;filter:blur(20px);
+}
+.about-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);
+  gap:clamp(36px, 6vw, 92px);
+  align-items:center;
+}
+.about-visual{position:relative;padding:0 0 54px}
+.about-frame{
+  position:relative;
+  border-radius:6px;
+  overflow:hidden;
+  background:var(--navy);
+  border:1px solid rgba(196,216,246,.2);
+  box-shadow:0 40px 90px -50px rgba(0,0,0,.9);
+}
+.about-frame::before{
+  content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(200deg, rgba(5,10,20,.05), rgba(5,10,20,.45));
+  pointer-events:none;
+}
+.about-frame img{
+  width:100%;height:100%;aspect-ratio:1/1;object-fit:contain;
+  filter:saturate(.92) contrast(1.02);
+  transition:transform 1.4s var(--ease);
+}
+.about-frame:hover img{transform:none}
+.about-visual::before{
+  content:"";position:absolute;top:-18px;left:-18px;z-index:-1;
+  width:46%;height:46%;
+  border-top:1px solid rgba(196,216,246,.4);
+  border-left:1px solid rgba(196,216,246,.4);
+  border-top-left-radius:6px;
+}
+.about-badge{
+  position:absolute;right:clamp(4px, 2vw, 26px);bottom:0;
+  z-index:2;
+  width:min(74%, 280px);
+  padding:22px 22px 20px;
+  border:1px solid rgba(196,216,246,.24);
+  border-radius:14px;
+  background:linear-gradient(160deg, rgba(16,30,54,.94), rgba(8,15,28,.94));
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  box-shadow:0 30px 60px -30px rgba(0,0,0,.9);
+}
+.about-badge .mono{
+  font-family:var(--serif);font-size:1.5rem;font-style:italic;
+  color:var(--silver-2);
+}
+.about-badge p{
+  margin:8px 0 0;
+  font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;
+  line-height:1.7;color:var(--muted);
+}
+.about-copy .section-title{margin-bottom:0}
+.about-copy p{color:var(--muted);margin:24px 0 0;max-width:52ch}
+.about-copy p strong{color:var(--silver-2);font-weight:400}
+.about-sign{
+  margin-top:38px !important;
+  font-family:var(--serif);font-style:italic;
+  font-size:1.55rem;color:var(--silver-2) !important;
+}
+.about-sign span{
+  display:block;margin-top:6px;
+  font-family:var(--sans);font-style:normal;
+  font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--muted-2);
+}
+.about-list{
+  display:flex;flex-wrap:wrap;gap:8px;
+  margin-top:32px;padding:0;list-style:none;
+}
+.about-list li{
+  padding:9px 16px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--steel);
+  transition:border-color .4s, color .4s, background-color .4s;
+}
+.about-list li:hover{border-color:var(--blue-line);color:var(--silver-2);background:var(--blue-soft)}
+
+/* ---------- pilares ---------- */
+.pillars{border-block:1px solid var(--line);background:linear-gradient(180deg,rgba(10,21,38,.5),transparent)}
+.pillars-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+}
+.pillar{
+  position:relative;
+  padding:clamp(34px, 4.4vw, 54px) clamp(22px, 3vw, 44px);
+  border-left:1px solid var(--line);
+  transition:background-color .5s var(--ease-soft);
+}
+.pillar:first-child{border-left:0;padding-left:0}
+.pillar:last-child{padding-right:0}
+.pillar:hover{background:rgba(74,111,247,.045)}
+.pillar .num{
+  font-family:var(--serif);
+  font-size:.95rem;font-style:italic;
+  color:var(--blue-2);
+  letter-spacing:.1em;
+}
+.pillar h3{
+  margin:14px 0 10px;
+  font-family:var(--serif);font-weight:400;
+  font-size:clamp(1.25rem, 2vw, 1.55rem);
+  color:var(--silver-2);
+}
+.pillar p{margin:0;color:var(--muted);font-size:.94rem;max-width:34ch}
+.pillar svg{position:absolute;top:clamp(34px,4.4vw,54px);right:clamp(22px,3vw,44px);width:26px;height:26px;color:var(--steel);opacity:.55}
+
+/* ---------- serviços ---------- */
+.services{position:relative;padding:clamp(84px, 11vw, 146px) 0}
+.services-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:40px;
+  margin-bottom:clamp(38px, 5vw, 60px);
+}
+.services-head .section-lead{margin-bottom:4px}
+.services-note{
+  flex:none;
+  display:inline-flex;align-items:center;gap:11px;
+  padding-bottom:10px;
+  font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--muted-2);
+}
+.services-note::before{content:"";width:28px;height:1px;background:var(--line-2)}
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:clamp(14px,1.6vw,22px);
+}
+.service{
+  position:relative;
+  display:flex;flex-direction:column;
+  grid-column:span 2;
+  padding:clamp(28px, 3vw, 40px);
+  border:1px solid var(--line-2);
+  border-radius:22px;
+  background:linear-gradient(165deg, var(--navy-2), var(--bg-soft) 58%, rgba(255,255,255,.02));
+  box-shadow:0 24px 50px -30px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.1);
+  overflow:hidden;
+  isolation:isolate;
+  transition:transform .55s var(--ease), border-color .45s, box-shadow .55s var(--ease-soft);
+}
+.service::before{
+  content:"";position:absolute;inset:0;z-index:-1;opacity:0;
+  background:
+    radial-gradient(75% 70% at 18% 0%, rgba(74,111,247,.17), transparent 62%),
+    linear-gradient(180deg, rgba(255,255,255,.03), transparent);
+  transition:opacity .55s var(--ease-soft);
+}
+.service::after{
+  content:"";position:absolute;left:0;top:0;height:1px;width:100%;
+  background:linear-gradient(90deg,transparent,var(--blue-2),transparent);
+  transform:scaleX(0);opacity:0;
+  transition:transform .7s var(--ease), opacity .4s;
+}
+.service:hover::before{opacity:1}
+.service:hover::after{transform:scaleX(1);opacity:1}
+.service-top{display:flex;align-items:flex-start;justify-content:space-between;gap:18px}
+.service-icon{
+  width:56px;height:56px;flex:none;
+  display:grid;place-items:center;
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:16px;
+  color:#fff;
+  background:linear-gradient(150deg,#4a6ff7,#1d2a7c);
+  box-shadow:0 14px 28px -12px rgba(74,111,247,.65), inset 0 1px 0 rgba(255,255,255,.22);
+  transition:color .45s, border-color .45s, box-shadow .45s, transform .6s var(--ease);
+}
+.service-icon svg{width:24px;height:24px}
+.service:hover .service-icon{
+  color:#fff;border-color:var(--blue-line);
+  box-shadow:0 0 26px rgba(74,111,247,.22), inset 0 1px 0 rgba(255,255,255,.16);
+  transform:translateY(-2px) rotate(-2deg);
+}
+.service .idx{
+  font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.7rem;line-height:1;
+  color:rgba(164,184,246,.38);letter-spacing:.02em;
+}
+.service h3{
+  margin:26px 0 10px;
+  font-family:var(--serif);font-weight:400;
+  font-size:clamp(1.4rem, 2.2vw, 1.72rem);
+  line-height:1.2;
+  letter-spacing:-.01em;
+  color:var(--silver-2);
+}
+.service p{margin:0;color:var(--muted);font-size:.94rem;line-height:1.65;flex:1}
+.service .go{
+  display:inline-flex;align-items:center;gap:10px;align-self:flex-start;
+  margin-top:30px;padding:11px 18px;
+  border:1px solid var(--line-2);border-radius:999px;
+  background:rgba(255,255,255,.03);
+  font-size:.64rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--silver-2);
+  transition:color .35s, gap .45s var(--ease);
+}
+.service .go svg{width:14px;height:14px}
+.service:hover .go{color:#fff;gap:16px;background:var(--blue-soft);border-color:var(--blue-line)}
+.service:nth-child(4),.service:nth-child(5){grid-column:span 3}
+.service:hover{transform:translateY(-6px);border-color:var(--blue-line);box-shadow:0 34px 64px -28px rgba(74,111,247,.5), inset 0 1px 0 rgba(255,255,255,.14)}
+
+/* ---------- galeria ---------- */
+.gallery{position:relative;padding:clamp(80px, 10vw, 130px) 0 clamp(84px, 11vw, 140px)}
+.gallery-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:clamp(32px, 4vw, 48px)}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-auto-rows:clamp(130px, 15.2vw, 214px);
+  gap:clamp(8px, 1vw, 14px);
+}
+.g-item{
+  position:relative;
+  padding:0;border:0;margin:0;
+  background:var(--navy);
+  border-radius:10px;
+  overflow:hidden;
+  cursor:zoom-in;
+  isolation:isolate;
+}
+.g-item:nth-child(1){grid-column:span 2;grid-row:span 2}
+.g-item:nth-child(4){grid-column:span 2}
+.g-item:nth-child(6){grid-column:span 2}
+.g-item img{
+  width:100%;height:100%;object-fit:cover;
+  filter:saturate(.85) brightness(.88);
+  transition:transform 1.2s var(--ease), filter .7s;
+}
+.g-item::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg, rgba(17,25,74,.02) 30%, rgba(17,25,74,.72) 100%);
+  opacity:.85;transition:opacity .5s;
+}
+.g-item:hover img{transform:scale(1.06);filter:saturate(1) brightness(.95)}
+.g-item:hover::after{opacity:.65}
+.g-item .cap{
+  position:absolute;left:16px;right:16px;bottom:14px;z-index:2;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  text-align:left;
+  font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--silver-2);
+  opacity:.82;transform:translateY(4px);
+  transition:transform .5s var(--ease), opacity .5s;
+}
+.g-item:hover .cap{transform:none;opacity:1}
+.g-item .cap svg{width:16px;height:16px;flex:none;color:var(--silver)}
+
+/* ---------- depoimentos ---------- */
+.quotes{
+  position:relative;
+  padding:clamp(80px, 10vw, 130px) 0;
+  border-block:1px solid var(--line);
+  background:
+    radial-gradient(60% 80% at 50% 0%, rgba(74,111,247,.1), transparent 60%),
+    linear-gradient(180deg, rgba(9,18,33,.5), transparent 70%);
+  overflow:hidden;
+}
+.quotes::before{
+  content:"“";position:absolute;top:-30px;right:6%;
+  font-family:var(--serif);font-size:26rem;line-height:1;
+  color:rgba(196,216,246,.045);pointer-events:none;
+}
+.quotes-inner{position:relative;display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(34px, 5vw, 80px);align-items:center}
+.quotes-copy .section-title{font-size:clamp(2rem, 3.6vw, 3rem)}
+.quotes-copy p{color:var(--muted);margin:22px 0 0;max-width:36ch}
+.quote-controls{display:flex;align-items:center;gap:12px;margin-top:34px}
+.q-btn{
+  width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line-2);
+  background:rgba(255,255,255,.02);
+  display:grid;place-items:center;
+  cursor:pointer;
+  color:var(--silver);
+  transition:border-color .35s, background-color .35s, color .35s, transform .4s;
+}
+.q-btn:hover{border-color:var(--blue-line);background:var(--blue-soft);color:#fff}
+.q-btn:active{transform:scale(.95)}
+.q-btn svg{width:16px;height:16px}
+.q-dots{display:flex;align-items:center;gap:8px;margin-left:12px}
+.q-dot{
+  width:22px;height:2px;border:0;padding:0;border-radius:2px;
+  background:rgba(196,216,246,.2);
+  cursor:pointer;transition:width .45s var(--ease), background-color .35s;
+}
+.q-dot.is-active{width:38px;background:var(--grad-silver)}
+.slider{overflow:hidden;border-radius:20px}
+.slider-track{display:flex;transition:transform .75s var(--ease-soft);will-change:transform}
+.slide{
+  flex:0 0 100%;
+  min-width:0;
+  padding:clamp(28px, 3.4vw, 44px);
+  border:1px solid var(--line);
+  border-radius:20px;
+  background:linear-gradient(155deg, rgba(19,35,62,.62), rgba(8,15,28,.72));
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06), 0 40px 80px -60px #000;
+}
+.stars{display:flex;gap:4px;color:var(--silver)}
+.stars svg{width:14px;height:14px}
+.slide blockquote{
+  margin:22px 0 0;
+  font-family:var(--serif);
+  font-size:clamp(1.16rem, 1.9vw, 1.42rem);
+  line-height:1.62;
+  letter-spacing:.002em;
+  color:var(--silver-2);
+}
+.slide .who{display:flex;align-items:center;gap:14px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.slide .who img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:1px solid var(--line-2);filter:grayscale(.15)}
+.slide .who b{display:block;font-weight:400;font-size:.9rem;letter-spacing:.04em;color:var(--silver-2)}
+.slide .who small{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2)}
+
+/* ---------- agendamento ---------- */
+.book{position:relative;overflow:hidden;padding:clamp(84px, 11vw, 140px) 0}
+#agendar[hidden]{display:none!important}
+.book::before{
+  content:"";position:absolute;left:-12%;top:10%;width:46vw;height:46vw;
+  background:radial-gradient(circle, rgba(74,111,247,.12), transparent 62%);
+  filter:blur(10px);pointer-events:none;
+}
+.book-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:clamp(36px, 6vw, 80px);align-items:start}
+.book-copy{position:sticky;top:calc(var(--header-h) + 34px)}
+.book-copy p{color:var(--muted);margin:24px 0 0;max-width:46ch}
+.book-points{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:16px}
+.book-points li{display:flex;gap:14px;align-items:flex-start;color:var(--steel);font-size:.94rem}
+.book-points svg{width:20px;height:20px;flex:none;margin-top:3px;color:var(--blue-2)}
+.book-points b{display:block;font-weight:400;color:var(--silver-2);letter-spacing:.02em}
+.book-direct{margin-top:36px;padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px 30px}
+.book-direct a{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;color:var(--silver);letter-spacing:.04em;transition:color .3s}
+.book-direct a:hover{color:#fff}
+.book-direct svg{width:17px;height:17px;color:var(--blue-2)}
+
+.form-card{
+  position:relative;
+  padding:clamp(24px, 3.4vw, 42px);
+  border:1px solid var(--line-2);
+  border-radius:22px;
+  background:linear-gradient(165deg, rgba(20,37,66,.55), rgba(7,13,24,.82));
+  box-shadow:0 50px 100px -70px rgba(0,0,0,1), inset 0 1px 0 rgba(255,255,255,.07);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
+}
+.form-card::before{
+  content:"";position:absolute;inset:-1px;border-radius:22px;z-index:-1;
+  background:linear-gradient(140deg, rgba(116,143,251,.4), transparent 32%, transparent 68%, rgba(196,216,246,.22));
+  opacity:.5;pointer-events:none;
+}
+.form-title{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:26px}
+.form-title h3{font-family:var(--serif);font-weight:400;font-size:1.55rem;margin:0;color:var(--silver-2)}
+.form-title span{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-2)}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.span-2{grid-column:span 2}
+.field label{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-2)}
+.field input,.field select,.field textarea{
+  width:100%;
+  padding:13px 15px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:rgba(255,255,255,.025);
+  color:var(--text);
+  font-family:var(--sans);font-size:.92rem;font-weight:300;
+  transition:border-color .35s, background-color .35s, box-shadow .35s;
+}
+.field textarea{resize:vertical;min-height:84px}
+.field input::placeholder,.field textarea::placeholder{color:var(--muted-2);opacity:.75}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;
+  border-color:var(--blue-line);
+  background:rgba(74,111,247,.05);
+  box-shadow:0 0 0 3px rgba(74,111,247,.12);
+}
+.field select{appearance:none;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%2393a2b8' stroke-width='1.4'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 15px center;padding-right:38px;
+}
+.field select option{background:#0a1526;color:var(--text)}
+.field input[type="date"]{color-scheme:dark}
+.field input[aria-invalid="true"],.field select[aria-invalid="true"]{
+  border-color:rgba(255,128,128,.6);
+  background:rgba(255,90,90,.05);
+  box-shadow:0 0 0 3px rgba(255,90,90,.08);
+}
+.field .hint{font-size:.66rem;color:var(--muted-2);letter-spacing:.02em}
+.form-card .btn{width:100%;margin-top:22px}
+.form-status{
+  margin:14px 0 0;
+  min-height:1.3em;
+  font-size:.78rem;letter-spacing:.03em;
+  color:var(--silver);
+  opacity:0;transform:translateY(4px);
+  transition:opacity .4s, transform .4s;
+}
+.form-status.is-visible{opacity:1;transform:none}
+.form-status.is-error{color:#ffb4b4}
+.form-legal{margin:14px 0 0;font-size:.66rem;line-height:1.7;color:var(--muted-2)}
+.form-legal a{color:var(--steel);text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- localização / contato ---------- */
+.contact{position:relative;padding:clamp(20px, 3vw, 40px) 0 clamp(84px, 10vw, 130px)}
+.contact-card{
+  display:grid;
+  grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);
+  border:1px solid var(--line);
+  border-radius:22px;
+  overflow:hidden;
+  background:linear-gradient(160deg, rgba(14,27,48,.6), rgba(6,11,20,.6));
+}
+.map-wrap{position:relative;min-height:420px;background:#0a1322;isolation:isolate}
+.map-wrap::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  box-shadow:inset 0 0 80px 30px rgba(17,25,74,.55);
+}
+.map-wrap iframe{
+  position:absolute;inset:0;width:100%;height:100%;border:0;
+  filter:invert(90%) hue-rotate(182deg) saturate(.55) brightness(.92) contrast(.92);
+}
+.map-tag{
+  position:absolute;left:18px;bottom:18px;z-index:2;
+  display:inline-flex;align-items:center;gap:9px;
+  padding:10px 16px;
+  border:1px solid var(--line-2);border-radius:999px;
+  background:rgba(6,11,20,.86);
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+  font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--silver);
+  transition:border-color .35s, color .35s;
+}
+.map-tag:hover{border-color:var(--blue-line);color:#fff}
+.map-tag svg{width:13px;height:13px;color:var(--blue-2)}
+.contact-info{padding:clamp(28px, 4vw, 48px);display:flex;flex-direction:column;justify-content:center;gap:26px}
+.contact-info h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;margin:0;color:var(--silver-2)}
+.contact-info h3 em{font-style:italic;color:var(--silver)}
+.c-block{display:grid;gap:6px;padding-top:20px;border-top:1px solid var(--line)}
+.c-block:first-of-type{padding-top:0;border-top:0}
+.c-block .k{font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted-2)}
+.c-block .v{font-size:.95rem;color:var(--silver-2)}
+.c-block .v a{transition:color .3s}
+.c-block .v a:hover{color:var(--blue-2)}
+.c-block .v small{display:block;font-size:.78rem;color:var(--muted);letter-spacing:.01em;margin-top:2px}
+.c-social{display:flex;gap:10px;margin-top:2px}
+.c-social a{
+  width:40px;height:40px;border-radius:50%;
+  border:1px solid var(--line);display:grid;place-items:center;
+  color:var(--silver);transition:border-color .35s, color .35s, background-color .35s, transform .4s;
+}
+.c-social a:hover{border-color:var(--blue-line);color:#fff;background:var(--blue-soft);transform:translateY(-2px)}
+.c-social svg{width:17px;height:17px}
+
+/* ---------- footer ---------- */
+.site-footer{border-top:1px solid var(--line);padding:clamp(46px, 6vw, 70px) 0 30px}
+.foot-top{display:flex;align-items:flex-start;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.foot-brand{max-width:340px}
+.foot-brand p{margin:18px 0 0;color:var(--muted-2);font-size:.86rem;line-height:1.85}
+.foot-nav{display:flex;flex-wrap:wrap;gap:10px 34px;padding-top:6px}
+.foot-nav a{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);transition:color .3s}
+.foot-nav a:hover{color:var(--silver-2)}
+.foot-bottom{
+  display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
+  margin-top:clamp(34px, 5vw, 54px);padding-top:24px;
+  border-top:1px solid var(--line);
+  font-size:.68rem;letter-spacing:.1em;color:var(--muted-2);
+}
+.foot-bottom a{color:var(--steel)}
+.foot-bottom a:hover{color:var(--silver-2)}
+.to-top{
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--steel);
+}
+.to-top svg{width:13px;height:13px;transition:transform .4s var(--ease)}
+.to-top:hover svg{transform:translateY(-3px)}
+
+/* ---------- flutuantes ---------- */
+.floating{
+  position:fixed;right:clamp(16px, 2.4vw, 28px);bottom:clamp(16px, 2.4vw, 28px);z-index:80;
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+}
+.fab{
+  width:52px;height:52px;border-radius:50%;
+  display:grid;place-items:center;
+  border:1px solid var(--line-2);
+  background:rgba(8,14,25,.9);
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+  color:var(--silver-2);
+  cursor:pointer;
+  box-shadow:0 18px 40px -20px rgba(0,0,0,.9);
+  transition:transform .45s var(--ease), border-color .35s, background-color .35s, opacity .4s, visibility .4s;
+}
+.fab:hover{transform:translateY(-3px);border-color:var(--blue-line);background:rgba(15,27,49,.95)}
+.fab svg{width:20px;height:20px}
+.fab-wa{
+  width:auto;height:52px;padding:0 20px;
+  display:flex;align-items:center;gap:10px;border-radius:999px;
+  background:linear-gradient(150deg,#4a6ff7,#1d2a7c);
+  border-color:rgba(255,255,255,.22);
+  color:#fff;
+  box-shadow:0 18px 40px -18px rgba(74,111,247,.75);
+}
+.fab-wa-label{font-size:.7rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.fab-wa::after{
+  content:"";position:absolute;inset:0;border-radius:999px;
+  border:1px solid rgba(116,143,251,.55);
+  animation:pulse 2.6s var(--ease-soft) infinite;
+  pointer-events:none;
+}
+.fab-wa{position:relative}
+@keyframes pulse{
+  0%{transform:scale(1);opacity:.8}
+  70%{transform:scale(1.55);opacity:0}
+  100%{transform:scale(1.55);opacity:0}
+}
+.fab-top{opacity:0;visibility:hidden;transform:translateY(8px)}
+.fab-top.is-visible{opacity:1;visibility:visible;transform:none}
+
+/* ---------- lightbox ---------- */
+.lightbox{
+  position:fixed;inset:0;z-index:150;
+  display:flex;align-items:center;justify-content:center;
+  padding:clamp(16px, 4vw, 54px);
+  background:rgba(3,5,10,.94);
+  -webkit-backdrop-filter:blur(18px);
+  backdrop-filter:blur(18px);
+  opacity:0;visibility:hidden;
+  transition:opacity .45s var(--ease-soft), visibility .45s;
+}
+.lightbox.is-open{opacity:1;visibility:visible}
+.lb-figure{margin:0;max-width:min(1100px, 100%);position:relative;transform:scale(.97);transition:transform .5s var(--ease)}
+.lightbox.is-open .lb-figure{transform:none}
+.lb-figure img{
+  max-height:min(76vh, 820px);width:auto;max-width:100%;
+  margin-inline:auto;
+  border-radius:8px;
+  border:1px solid rgba(196,216,246,.14);
+  box-shadow:0 50px 120px -40px #000;
+  background:#0a1322;
+}
+.lb-figure figcaption{
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+  margin-top:16px;
+  font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+}
+.lb-close{
+  position:absolute;top:clamp(14px, 3vw, 30px);right:clamp(14px, 3vw, 30px);
+  width:48px;height:48px;border-radius:50%;
+  border:1px solid rgba(196,216,246,.22);
+  background:rgba(10,18,32,.7);color:var(--silver-2);
+  display:grid;place-items:center;cursor:pointer;
+  transition:background-color .35s, border-color .35s, transform .4s;
+}
+.lb-close:hover{background:rgba(74,111,247,.16);border-color:var(--blue-line);transform:rotate(90deg)}
+.lb-close svg{width:18px;height:18px}
+.lb-nav{
+  position:absolute;top:50%;transform:translateY(-50%);
+  width:52px;height:52px;border-radius:50%;
+  border:1px solid rgba(196,216,246,.22);
+  background:rgba(10,18,32,.7);color:var(--silver-2);
+  display:grid;place-items:center;cursor:pointer;
+  transition:background-color .35s, border-color .35s;
+}
+.lb-nav:hover{background:rgba(74,111,247,.16);border-color:var(--blue-line)}
+.lb-nav svg{width:18px;height:18px}
+.lb-prev{left:clamp(10px, 2.5vw, 26px)}
+.lb-next{right:clamp(10px, 2.5vw, 26px)}
+
+/* ---------- reveals ---------- */
+[data-reveal]{
+  opacity:0;
+  transform:translateY(26px);
+  transition:opacity .9s var(--ease-soft), transform .9s var(--ease-soft);
+  transition-delay:var(--d, 0ms);
+}
+[data-reveal].is-visible{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  [data-reveal]{opacity:1;transform:none}
+  .hero-img{transform:none}
+}
+
+/* ---------- responsivo ---------- */
+@media (max-width:1080px){
+  .nav{display:none}
+  .burger{display:flex}
+  .hero-seal{display:none}
+  .hero-grid-lines{background-size:calc(100% / 2) 100%}
+  .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .service,.service:nth-child(4),.service:nth-child(5){grid-column:auto}
+  .quotes-inner{grid-template-columns:1fr;gap:34px}
+  .quotes::before{font-size:16rem;top:-20px}
+  .book-grid{grid-template-columns:1fr}
+  .book-copy{position:static}
+  .contact-card{grid-template-columns:1fr}
+  .map-wrap{min-height:340px;order:2}
+  .about-grid{grid-template-columns:1fr;gap:46px}
+  .about-visual{max-width:560px}
+  .about-frame img{aspect-ratio:1/1}
+}
+@media (max-width:820px){
+  :root{--header-h:70px}
+  .pillars-grid{grid-template-columns:1fr}
+  .pillar{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-right:0}
+  .pillar:first-child{border-top:0}
+  .pillar svg{position:static;margin-bottom:14px}
+  .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto;gap:8px}
+  .g-item{aspect-ratio:1/1}
+  .g-item:nth-child(1){grid-column:span 2;grid-row:auto;aspect-ratio:16/10}
+  .g-item:nth-child(4),.g-item:nth-child(6),.g-item:nth-child(7){grid-column:span 1}
+  .hero{padding-top:calc(var(--header-h) + 40px)}
+  .hero-meta{gap:10px 20px;font-size:.68rem}
+  .services-head,.gallery-head{flex-direction:column;align-items:flex-start;gap:18px}
+  .services-head .services-note{padding-bottom:0}
+  .scroll-cue{display:none}
+  .foot-top{gap:28px}
+  .form-card .btn{width:100%}
+}
+@media (max-width:620px){
+  body{font-size:15.5px}
+  .hero-title{font-size:clamp(3.6rem, 21vw, 6rem)}
+  .hero-lead{font-size:.96rem}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .btn{width:100%}
+  .header-cta .btn{display:none}
+  .header-inner{gap:14px}
+  .brand-mark{width:90px;height:38px}
+  .brand-word b{font-size:.9rem}
+  .brand-word small{font-size:.5rem;letter-spacing:.34em}
+  .services-grid{grid-template-columns:1fr}
+  .service{padding:26px}
+  .f-grid{grid-template-columns:1fr}
+  .field.span-2{grid-column:span 1}
+  .about-badge{right:12px;width:76%}
+  .quote-controls{margin-top:26px}
+  .lb-nav{top:auto;bottom:18px;transform:none;width:46px;height:46px}
+  .lb-prev{left:18px}
+  .lb-next{right:18px}
+  .lb-figure img{max-height:64vh}
+  .lb-figure figcaption{font-size:.62rem;padding-right:60px}
+  .map-wrap{min-height:300px}
+  .floating .fab-top{display:none}
+  .fab-wa-label{display:none}
+  .fab-wa{width:52px;padding:0}
+  .foot-bottom{font-size:.62rem}
+  .g-item .cap{font-size:.6rem;left:12px;bottom:10px;letter-spacing:.14em}
+}
+</style>
+</head>
+<body>
+<!--
+  ============================================================
+  ELIAS HAIR DESIGN — dados do Google Maps
+  ------------------------------------------------------------
+  Conferidos no perfil "Elias Hair Design" em 14/12/2026:
+  endereco R. Mozart Calheiros, 2245 - Conj. Hab. Izidro
+  Pedroso, Dourados/MS, CEP 79840-508; telefone/WhatsApp
+  (67) 99653-2542; horarios Seg-Qui 8h-18h (terca ate 18h30),
+  Sex-Sab 8h-19h, Dom fechado.
+  Instagram oficial: @hairdesigncosta (ja linkado no site).
+  Avaliacoes: o perfil ainda nao tem notas no Google;
+  a secao de depoimentos convida clientes a avaliar.
+  Fotos da galeria: imagens do Instagram serao salvas em
+  assets/ pelo cliente e os src da secao "Resultados que
+  falam" serao trocados por esses arquivos locais.
+  ============================================================
+-->
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#inicio" class="brand" aria-label="Elias Hair Design — início">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/logo.jpeg" alt=""></span>
+      
+    </a>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="header-cta">
+    <div class="header-social">
+      <a class="social-btn" href="https://www.instagram.com/hairdesigncosta" target="_blank" rel="noopener" aria-label="Instagram da Elias Hair Design (@hairdesigncosta)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r=".7" fill="currentColor" stroke="none"/></svg></a>
+      <a class="social-btn" href="https://wa.me/5567996532542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Elias%20Hair%20Design." target="_blank" rel="noopener" aria-label="Falar no WhatsApp da Elias Hair Design"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.3Z"/><path d="M8.6 8.7c.4-.8.8-.8 1.1-.8h.7c.2 0 .5 0 .7.5l.7 1.7c.1.3 0 .5-.1.7l-.6.7c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2.1 2 .3.2.5.2.7 0l.7-.8c.2-.2.4-.3.7-.2l1.6.8c.3.2.5.3.5.6v.6c0 .4-.2 1-.8 1.4-.6.4-1.4.6-2.3.3-1.9-.5-3.6-1.6-4.9-3.1-1.1-1.3-1.9-2.7-2.1-4.2-.1-.8.1-1.5.5-1.9Z"/></svg></a>
+    </div>
+
+      <a href="https://wa.me/5567996532542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Elias%20Hair%20Design." target="_blank" rel="noopener" class="btn btn-primary">
+        Agendar horário
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Menu mobile">
+    <a class="m-link" href="#sobre" style="transition-delay:.05s"><i>01</i>Sobre</a>
+    <a class="m-link" href="#servicos" style="transition-delay:.1s"><i>02</i>Serviços</a>
+    <a class="m-link" href="#galeria" style="transition-delay:.15s"><i>03</i>Galeria</a>
+    <a class="m-link" href="#depoimentos" style="transition-delay:.2s"><i>04</i>Depoimentos</a>
+    <a class="m-link" href="https://wa.me/5567996532542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Elias%20Hair%20Design." target="_blank" rel="noopener" style="transition-delay:.25s"><i>05</i>Agendar</a>
+    <a class="m-link" href="#contato" style="transition-delay:.3s"><i>06</i>Contato</a>
+  </nav>
+  <div class="m-foot">
+    <span>Dourados · Mato Grosso do Sul</span>
+    <a href="https://wa.me/5567996532542" target="_blank" rel="noopener">WhatsApp →</a>
+  </div>
+</div>
+
+<main id="conteudo">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="inicio" aria-label="Elias Hair Design">
+    <div class="hero-media" aria-hidden="true">
+      <img class="hero-img" id="heroImg"
+           src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=2200&q=80"
+           alt="" fetchpriority="high" decoding="async">
+    </div>
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Salão de beleza · Dourados, MS</p>
+        <h1 class="hero-title">
+          <span class="hero-name">Elias</span>
+          <span class="hero-sub">Hair&nbsp;Design</span>
+        </h1>
+        <p class="hero-lead">
+          Corte, cor e cuidado sob medida para a sua essência.
+          Uma experiência de beleza com <strong>técnica, escuta e acabamento impecável</strong> —
+          do primeiro café ao último fio.
+        </p>
+        <div class="hero-actions">
+          <a href="https://wa.me/5567996532542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Elias%20Hair%20Design." target="_blank" rel="noopener" class="btn btn-primary">
+            Agendar meu horário
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#servicos" class="btn btn-ghost">
+            Conhecer os serviços
+          </a>
+        </div>
+        <ul class="hero-meta">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+            Dourados · MS
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.6V12l3 1.8"/></svg>
+            Segunda a sábado · a partir das 8h
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="15" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10.5h16"/></svg>
+            Atendimento com hora marcada
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-seal" aria-hidden="true">
+        <svg class="ring" viewBox="0 0 168 168">
+          <defs>
+            <path id="sealPath" d="M84,84 m-63,0 a63,63 0 1,1 126,0 a63,63 0 1,1 -126,0"/>
+          </defs>
+          <text><textPath href="#sealPath" startOffset="0">Elias Hair Design · Beleza sob medida · Dourados · MS · </textPath></text>
+        </svg>
+        <span class="core">E</span>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#sobre" aria-label="Rolar para a seção sobre">
+      <span>Explorar</span>
+      <span class="line" aria-hidden="true"></span>
+    </a>
+  </section>
+
+  <!-- ===================== MARQUEE ===================== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <img class="marquee-logo" src="assets/logo.jpeg" alt="" aria-hidden="true">
+        <i></i>
+        <span>Corte autoral</span><i></i>
+        <span>Coloração</span><i></i>
+        <span>Mechas &amp; iluminado</span><i></i>
+        <span>Tratamentos</span><i></i>
+        <span>Escova &amp; penteados</span><i></i>
+        <span>Barbearia</span><i></i>
+        
+      </div>
+      <div class="marquee-group">
+        <img class="marquee-logo" src="assets/logo.jpeg" alt="" aria-hidden="true">
+        <i></i>
+        <span>Corte autoral</span><i></i>
+        <span>Coloração</span><i></i>
+        <span>Mechas &amp; iluminado</span><i></i>
+        <span>Tratamentos</span><i></i>
+        <span>Escova &amp; penteados</span><i></i>
+        <span>Barbearia</span><i></i>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section class="about" id="sobre" aria-labelledby="sobre-title">
+    <div class="shell about-grid">
+      <div class="about-visual" data-reveal>
+        <div class="about-frame">
+          <img src="assets/folder.jpeg"
+               alt="Folder da Elias Hair Design com foto do salão e orientações de cuidado com os cabelos"
+               loading="lazy" decoding="async">
+        </div>
+        <div class="about-badge">
+          <span class="mono">Elias</span>
+          <p>Atendimento 1:1<br>do diagnóstico ao acabamento</p>
+        </div>
+      </div>
+
+      <div class="about-copy">
+        <p class="eyebrow" data-reveal>01 — O salão</p>
+        <h2 class="section-title" id="sobre-title" data-reveal style="--d:60ms">
+          Um espaço pensado para<br><em>o seu tempo</em>
+        </h2>
+        <p data-reveal style="--d:120ms">
+          Na Elias Hair Design, beleza não é pressa. É conversa, diagnóstico e execução
+          com calma. Cada pessoa é única — e o cabelo também.
+        </p>
+        <p data-reveal style="--d:180ms">
+          Trabalhamos com <strong>produtos profissionais</strong>, técnicas atuais de corte
+          e coloração e um ambiente reservado, para que você saia da cadeira sentindo
+          exatamente o que imaginou. Ou melhor.
+        </p>
+        <p class="about-sign" data-reveal style="--d:240ms">
+          Elias
+          <span>Hair designer · fundador</span>
+        </p>
+        <ul class="about-list" data-reveal style="--d:300ms">
+          <li>É recomendado marcar hora</li>
+          <li>Produtos premium</li>
+          <li>Café &amp; espumante</li>
+          <li>Atendimento reservado</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PILARES ===================== -->
+  <section class="pillars" aria-label="Nossos pilares">
+    <div class="shell pillars-grid">
+      <article class="pillar" data-reveal>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l.9-4.1A7.5 7.5 0 1 1 20 12.5Z"/><path d="M9 11h6M9 14h4"/></svg>
+        <span class="num">01</span>
+        <h3>Escuta antes da tesoura</h3>
+        <p>Consulta e diagnóstico do fio antes de qualquer transformação. Seu objetivo vem primeiro.</p>
+      </article>
+      <article class="pillar" data-reveal style="--d:90ms">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 14 9l5.5 2L14 13l-2 5.5L10 13 4.5 11 10 9Z"/><path d="M18.5 16.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8Z"/></svg>
+        <span class="num">02</span>
+        <h3>Técnica com assinatura</h3>
+        <p>Formação contínua, repertório atual e precisão no corte, na cor e na finalização.</p>
+      </article>
+      <article class="pillar" data-reveal style="--d:180ms">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.4V12l3.1 1.9"/></svg>
+        <span class="num">03</span>
+        <h3>Experiência sem pressa</h3>
+        <p>Agenda enxuta e atendimento dedicado. Aqui, cada horário é só seu.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== SERVIÇOS ===================== -->
+  <section class="services" id="servicos" aria-labelledby="servicos-title">
+    <div class="shell">
+      <div class="services-head">
+        <div>
+          <p class="eyebrow" data-reveal>02 — Serviços</p>
+          <h2 class="section-title" id="servicos-title" data-reveal style="--d:60ms">
+            Do corte ao <em>brilho final</em>
+          </h2>
+          <p class="section-lead" data-reveal style="--d:120ms">
+            Serviços completos de cabelo e beleza, com avaliação personalizada em todos os atendimentos.
+          </p>
+        </div>
+        <span class="services-note" data-reveal style="--d:160ms">Sob consulta</span>
+      </div>
+
+      <div class="services-grid">
+        <article class="service" data-reveal>
+          <div class="service-top">
+            <span class="service-icon" aria-hidden="true">
+              <svg class="lucide lucide-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg>
+            </span>
+            <span class="idx">01</span>
+          </div>
+          <h3>Corte &amp; design</h3>
+          <p>Cortes autorais que respeitam o formato do rosto, a textura do fio e o seu jeito de viver. Inclui finalização.</p>
+          <a class="go" href="https://wa.me/5567996532542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Elias%20Hair%20Design." target="_blank" rel="noopener">Agendar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="service" data-reveal style="--d:70ms">
+          <div class="service-top">
+            <span class="service-icon" aria-hidden="true">
+              <svg class="lucide lucide-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg>
+            </span>
+            <span class="idx">02</span>
+          </div>
+          <h3>Coloração &amp; mechas</h3>
+          <p>Loiros iluminados, morenos profundos, mechas e correção de cor — com técnica e cuidado com a fibra.</p>
+          <a class="go" href="https://wa.me/5567996532542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Elias%20Hair%20Design." target="_blank" rel="noopener">Agendar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="service" data-reveal style="--d:140ms">
+          <div class="service-top">
+            <span class="service-icon" aria-hidden="true">
+              <svg class="lucide lucide-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg>
+            </span>
+            <span class="idx">03</span>
+          </div>
+          <h3>Tratamentos capilares</h3>
+          <p>Cronograma, hidratação profunda, reconstrução e selagem para devolver brilho, força e movimento.</p>
+          <a class="go" href="https://wa.me/5567996532542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Elias%20Hair%20Design." target="_blank" rel="noopener">Agendar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="service" data-reveal>
+          <div class="service-top">
+            <span class="service-icon" aria-hidden="true">
+              <svg class="lucide lucide-wind" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/><path d="M9.8 4.4A2 2 0 1 1 11 8H2"/></svg>
+            </span>
+            <span class="idx">04</span>
+          </div>
+          <h3>Escova &amp; penteados</h3>
+          <p>Do liso espelhado ao ondulado natural. Penteados para festas, formaturas, eventos e noivas.</p>
+          <a class="go" href="https://wa.me/5567996532542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Elias%20Hair%20Design." target="_blank" rel="noopener">Agendar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="service" data-reveal style="--d:70ms">
+          <div class="service-top">
+            <span class="service-icon" aria-hidden="true">
+              <svg class="lucide lucide-slice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 16.586V19a1 1 0 0 1-1 1H2L18.37 3.63a1 1 0 1 1 3 3l-9.663 9.663a1 1 0 0 1-1.414 0L8 14"/></svg>
+            </span>
+            <span class="idx">05</span>
+          </div>
+          <h3>Barbearia</h3>
+          <p>Corte masculino, degradê, barba desenhada e acabamento clássico na navalha, com toalha quente.</p>
+          <a class="go" href="https://wa.me/5567996532542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Elias%20Hair%20Design." target="_blank" rel="noopener">Agendar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERIA ===================== -->
+  <section class="gallery" id="galeria" aria-labelledby="galeria-title">
+    <div class="shell">
+      <div class="gallery-head">
+        <div>
+          <p class="eyebrow" data-reveal>03 — Galeria</p>
+          <h2 class="section-title" id="galeria-title" data-reveal style="--d:60ms">
+            Resultados que <em>falam</em>
+          </h2>
+        </div>
+        <p class="section-lead" data-reveal style="--d:120ms;max-width:34ch">
+          Um recorte do que acontece por aqui. Clique para ampliar.
+        </p>
+      </div>
+
+      <!-- FOTOS DO INSTAGRAM (@hairdesigncosta): salvar os arquivos em assets/ e trocar src/data-full dos itens abaixo pelos arquivos locais. -->
+      <div class="gallery-grid">
+        <button class="g-item" type="button" data-full="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1600&q=85" data-cap="Ondas naturais" aria-label="Ampliar foto: Ondas naturais">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1300&q=80" alt="Mulher de costas com cabelo longo ondulado e iluminado" loading="lazy" decoding="async">
+          <span class="cap"><span>Ondas naturais</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8"/><path d="M10 20H4v-6M4 20l8-8"/></svg>
+          </span>
+        </button>
+
+        <button class="g-item" type="button" data-full="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=1600&q=85" data-cap="Escova &amp; finalização" aria-label="Ampliar foto: Escova e finalização">
+          <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=900&q=80" alt="Profissional finalizando escova em cabelo castanho" loading="lazy" decoding="async">
+          <span class="cap"><span>Escova</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8"/><path d="M10 20H4v-6M4 20l8-8"/></svg>
+          </span>
+        </button>
+
+        <button class="g-item" type="button" data-full="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1600&q=85" data-cap="Movimento &amp; brilho" aria-label="Ampliar foto: Movimento e brilho">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=80" alt="Cabeleireira sorrindo enquanto modela o cabelo de uma cliente" loading="lazy" decoding="async">
+          <span class="cap"><span>Brilho</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8"/><path d="M10 20H4v-6M4 20l8-8"/></svg>
+          </span>
+        </button>
+
+        <button class="g-item" type="button" data-full="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1600&q=85" data-cap="Barbearia clássica" aria-label="Ampliar foto: Barbearia clássica">
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1300&q=80" alt="Interior de barbearia com cadeiras de couro e iluminação quente" loading="lazy" decoding="async">
+          <span class="cap"><span>Barbearia</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8"/><path d="M10 20H4v-6M4 20l8-8"/></svg>
+          </span>
+        </button>
+
+        <button class="g-item" type="button" data-full="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1600&q=85" data-cap="Detalhes de make" aria-label="Ampliar foto: Detalhes de maquiagem">
+          <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=80" alt="Pincéis de maquiagem em um pote sobre a bancada" loading="lazy" decoding="async">
+          <span class="cap"><span>Make</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8"/><path d="M10 20H4v-6M4 20l8-8"/></svg>
+          </span>
+        </button>
+
+        <button class="g-item" type="button" data-full="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=1600&q=85" data-cap="Esmaltação em prata" aria-label="Ampliar foto: Esmaltação em tons de prata">
+          <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=1300&q=80" alt="Mãos com esmaltação em tons de prata, branco e lilás sobre blusa de tricô" loading="lazy" decoding="async">
+          <span class="cap"><span>Detalhes</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8"/><path d="M10 20H4v-6M4 20l8-8"/></svg>
+          </span>
+        </button>
+
+        <button class="g-item" type="button" data-full="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=1600&q=85" data-cap="Loiros iluminados" aria-label="Ampliar foto: Loiros iluminados">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=1300&q=80" alt="Mulher loira com cabelo em camadas iluminado pela luz do sol" loading="lazy" decoding="async">
+          <span class="cap"><span>Loiros</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8"/><path d="M10 20H4v-6M4 20l8-8"/></svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DEPOIMENTOS ===================== -->
+  <section class="quotes" id="depoimentos" aria-labelledby="quotes-title">
+    <div class="shell quotes-inner">
+      <div class="quotes-copy">
+        <p class="eyebrow" data-reveal>04 — Depoimentos</p>
+        <h2 class="section-title" id="quotes-title" data-reveal style="--d:60ms">
+          Quem senta<br>na cadeira, <em>volta</em>
+        </h2>
+        <p data-reveal style="--d:120ms">
+          O perfil no Google ainda está recebendo as primeiras avaliações. Se você já
+          passou por aqui, conte como foi — é assim que novos clientes encontram a gente.
+        </p>
+        <div class="quote-controls" data-reveal style="--d:180ms">
+          <button class="q-btn" id="qPrev" type="button" aria-label="Depoimento anterior">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="q-btn" id="qNext" type="button" aria-label="Próximo depoimento">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <div class="q-dots" id="qDots" role="group" aria-label="Escolher depoimento"></div>
+        </div>
+      </div>
+
+      <div class="slider" data-reveal style="--d:140ms" id="quoteSlider">
+        <div class="slider-track" id="qTrack">
+          <article class="slide" role="group" aria-roledescription="avaliação" aria-label="Avalie a Elias Hair Design no Google">
+            <blockquote>
+              &ldquo;Passou por aqui? Conte como foi — o atendimento, o corte, a cor e o resultado.
+              Sua avaliação ajuda a Elias Hair Design a ser encontrada em Dourados.&rdquo;
+            </blockquote>
+            <div class="who">
+              <div>
+                <b>Elias Hair Design</b>
+                <small>Perfil no Google Maps — R. Mozart Calheiros, 2245</small>
+              </div>
+            </div>
+            <p style="margin-top:22px"><a class="btn btn-primary" href="https://www.google.com/maps/place/Elias+Hair+Design/@-22.2405876,-54.7911484,17z/data=!3m1!4b1!4m6!3m5!1s0x9489a9ba784be0ad:0x5439d60514cfeedb!8m2!3d-22.2405876!4d-54.7911484!16s%2Fg%2F11wq3c4qg_" target="_blank" rel="noopener">Avaliar no Google</a></p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AGENDAMENTO ===================== -->
+  <!-- Agendamento oculto temporariamente: remover o atributo hidden para reativar esta seção (formulário preservado). -->
+  <section class="book" id="agendar" aria-labelledby="book-title" hidden>
+    <div class="shell book-grid">
+      <div class="book-copy">
+        <p class="eyebrow" data-reveal>05 — Agendamento</p>
+        <h2 class="section-title" id="book-title" data-reveal style="--d:60ms">
+          Seu próximo horário<br><em>começa aqui</em>
+        </h2>
+        <p data-reveal style="--d:120ms">
+          Preencha os dados e envie direto para o nosso WhatsApp.
+          Confirmamos a disponibilidade e os detalhes com você em seguida.
+        </p>
+        <ul class="book-points">
+          <li data-reveal style="--d:60ms">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6.5 9.5 17 4 11.5"/></svg>
+            <span><b>Resposta rápida</b>Atendimento pelo WhatsApp dentro do horário do salão.</span>
+          </li>
+          <li data-reveal style="--d:120ms">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6.5 9.5 17 4 11.5"/></svg>
+            <span><b>Sem compromisso</b>Avaliação e orçamento antes de qualquer serviço.</span>
+          </li>
+          <li data-reveal style="--d:180ms">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6.5 9.5 17 4 11.5"/></svg>
+            <span><b>Tempo dedicado</b>Cada horário é exclusivo, sem sobreposição de clientes.</span>
+          </li>
+        </ul>
+        <div class="book-direct" data-reveal style="--d:220ms">
+          <a href="https://wa.me/5567996532542" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.3Z"/><path d="M8.6 8.7c.4-.8.8-.8 1.1-.8h.7c.2 0 .5 0 .7.5l.7 1.7c.1.3 0 .5-.1.7l-.6.7c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2.1 2 .3.2.5.2.7 0l.7-.8c.2-.2.4-.3.7-.2l1.6.8c.3.2.5.3.5.6v.6c0 .4-.2 1-.8 1.4-.6.4-1.4.6-2.3.3-1.9-.5-3.6-1.6-4.9-3.1-1.1-1.3-1.9-2.7-2.1-4.2-.1-.8.1-1.5.5-1.9Z"/></svg>
+            (67) 99653-2542
+          </a>
+          <a href="https://www.instagram.com/hairdesigncosta" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r=".7" fill="currentColor" stroke="none"/></svg>
+            @hairdesigncosta
+          </a>
+        </div>
+      </div>
+
+      <div class="form-card" data-reveal style="--d:100ms">
+        <div class="form-title">
+          <h3>Agende seu horário</h3>
+          <span>Via WhatsApp</span>
+        </div>
+        <form id="bookForm" novalidate>
+          <div class="f-grid">
+            <div class="field span-2">
+              <label for="f-nome">Seu nome *</label>
+              <input id="f-nome" name="nome" type="text" placeholder="Como podemos te chamar?" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-whats">WhatsApp *</label>
+              <input id="f-whats" name="whatsapp" type="tel" inputmode="tel" placeholder="(67) 9 0000-0000" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="f-servico">Serviço *</label>
+              <select id="f-servico" name="servico" required>
+                <option value="" selected disabled>Selecione</option>
+                <option>Corte &amp; design</option>
+                <option>Coloração &amp; mechas</option>
+                <option>Tratamento capilar</option>
+                <option>Escova &amp; penteado</option>
+                <option>Barbearia</option>
+                <option>Outro / não sei ainda</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-data">Data desejada *</label>
+              <input id="f-data" name="data" type="date" required>
+            </div>
+            <div class="field">
+              <label for="f-periodo">Período</label>
+              <select id="f-periodo" name="periodo">
+                <option>Indiferente</option>
+                <option>Manhã</option>
+                <option>Tarde</option>
+              </select>
+            </div>
+            <div class="field span-2">
+              <label for="f-obs">Observações</label>
+              <textarea id="f-obs" name="obs" placeholder="Conte o que você tem em mente: referência, histórico do cabelo, alergias..."></textarea>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit">
+            Enviar pelo WhatsApp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.3Z"/><path d="M8.6 8.7c.4-.8.8-.8 1.1-.8h.7c.2 0 .5 0 .7.5l.7 1.7c.1.3 0 .5-.1.7l-.6.7c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2.1 2 .3.2.5.2.7 0l.7-.8c.2-.2.4-.3.7-.2l1.6.8c.3.2.5.3.5.6v.6c0 .4-.2 1-.8 1.4-.6.4-1.4.6-2.3.3-1.9-.5-3.6-1.6-4.9-3.1-1.1-1.3-1.9-2.7-2.1-4.2-.1-.8.1-1.5.5-1.9Z"/></svg>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form-legal">
+            Ao enviar, você será redirecionado ao WhatsApp com a mensagem pronta.
+            Seus dados não são armazenados neste site.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATO / MAPA ===================== -->
+  <section class="contact" id="contato" aria-labelledby="contato-title">
+    <div class="shell">
+      <p class="eyebrow" data-reveal>06 — Onde estamos</p>
+      <h2 class="section-title" id="contato-title" data-reveal style="--d:60ms">
+        Dourados, <em>MS</em>
+      </h2>
+      <div style="height:clamp(26px,4vw,44px)" aria-hidden="true"></div>
+
+      <div class="contact-card" data-reveal>
+        <div class="map-wrap">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-54.79915%2C-22.24759%2C-54.78315%2C-22.23359&amp;layer=mapnik&amp;marker=-22.2405876%2C-54.7911484"
+            title="Mapa da localização da Elias Hair Design em Dourados, MS"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <a class="map-tag" href="https://www.google.com/maps/place/Elias+Hair+Design/@-22.2405876,-54.7911484,17z/data=!3m1!4b1!4m6!3m5!1s0x9489a9ba784be0ad:0x5439d60514cfeedb!8m2!3d-22.2405876!4d-54.7911484!16s%2Fg%2F11wq3c4qg_" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+            Abrir no Google Maps
+          </a>
+        </div>
+
+        <div class="contact-info">
+          <h3>Venha nos <em>visitar</em></h3>
+          <div class="c-block">
+            <span class="k">Endereço</span>
+            <span class="v">R. Mozart Calheiros, 2245 — Conj. Hab. Izidro Pedroso
+              <small>Dourados/MS · CEP 79840-508 · <a href="https://www.google.com/maps/place/Elias+Hair+Design/@-22.2405876,-54.7911484,17z/data=!3m1!4b1!4m6!3m5!1s0x9489a9ba784be0ad:0x5439d60514cfeedb!8m2!3d-22.2405876!4d-54.7911484!16s%2Fg%2F11wq3c4qg_" target="_blank" rel="noopener">Ver no Google Maps</a></small>
+            </span>
+          </div>
+          <div class="c-block">
+            <span class="k">Horário de funcionamento</span>
+            <span class="v">Segunda a quinta · 8h às 18h
+              <small>Terça até 18h30 · Sexta e sábado · 8h às 19h &nbsp;|&nbsp; Domingo · fechado</small>
+            </span>
+          </div>
+          <div class="c-block">
+            <span class="k">Pagamento</span>
+            <span class="v">Cartão de crédito e débito
+              <small>Pagamento por aproximação (NFC) · É recomendado marcar hora</small>
+            </span>
+          </div>
+          <div class="c-block">
+            <span class="k">Contato</span>
+            <span class="v">
+              <a href="https://wa.me/5567996532542" target="_blank" rel="noopener">(67) 99653-2542</a>
+            </span>
+          </div>
+          <div class="c-block">
+            <span class="k">Acompanhe</span>
+            <div class="v">
+              <div class="c-social">
+                <a href="https://www.instagram.com/hairdesigncosta" target="_blank" rel="noopener" aria-label="Instagram da Elias Hair Design">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r=".7" fill="currentColor" stroke="none"/></svg>
+                </a>
+                <a href="https://wa.me/5567996532542" target="_blank" rel="noopener" aria-label="WhatsApp da Elias Hair Design">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.3Z"/><path d="M8.6 8.7c.4-.8.8-.8 1.1-.8h.7c.2 0 .5 0 .7.5l.7 1.7c.1.3 0 .5-.1.7l-.6.7c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2.1 2 .3.2.5.2.7 0l.7-.8c.2-.2.4-.3.7-.2l1.6.8c.3.2.5.3.5.6v.6c0 .4-.2 1-.8 1.4-.6.4-1.4.6-2.3.3-1.9-.5-3.6-1.6-4.9-3.1-1.1-1.3-1.9-2.7-2.1-4.2-.1-.8.1-1.5.5-1.9Z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="#inicio" class="brand" aria-label="Elias Hair Design — voltar ao início">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/logo.jpeg" alt=""></span>
+          
+        </a>
+        <p>Corte, cor e cuidado sob medida. Um salão de beleza em Dourados/MS com atendimento reservado e olhar para os detalhes.</p>
+      </div>
+      <nav class="foot-nav" aria-label="Navegação do rodapé">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="https://wa.me/5567996532542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Elias%20Hair%20Design." target="_blank" rel="noopener">Agendar</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Elias Hair Design · Dourados/MS</span>
+      <a class="to-top" href="#inicio">Voltar ao topo
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
+      <span style="opacity:.7">Fotos ilustrativas · Unsplash</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== FLUTUANTES ===================== -->
+<div class="floating">
+  <button class="fab fab-top" id="toTop" type="button" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+  <a class="fab fab-wa" href="https://wa.me/5567996532542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Elias%20Hair%20Design." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.3Z"/><path d="M8.6 8.7c.4-.8.8-.8 1.1-.8h.7c.2 0 .5 0 .7.5l.7 1.7c.1.3 0 .5-.1.7l-.6.7c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2.1 2 .3.2.5.2.7 0l.7-.8c.2-.2.4-.3.7-.2l1.6.8c.3.2.5.3.5.6v.6c0 .4-.2 1-.8 1.4-.6.4-1.4.6-2.3.3-1.9-.5-3.6-1.6-4.9-3.1-1.1-1.3-1.9-2.7-2.1-4.2-.1-.8.1-1.5.5-1.9Z"/></svg><span class="fab-wa-label">Agendar no WhatsApp</span>
+  </a>
+</div>
+
+<!-- ===================== LIGHTBOX ===================== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeria ampliada" aria-hidden="true">
+  <button class="lb-close" id="lbClose" type="button" aria-label="Fechar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Foto anterior">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+  </button>
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Próxima foto">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </button>
+  <figure class="lb-figure">
+    <img id="lbImg" alt="">
+    <figcaption><span id="lbCap"></span><span id="lbCount"></span></figcaption>
+  </figure>
+</div>
+
+<noscript>
+  <style>
+    [data-reveal]{opacity:1 !important;transform:none !important}
+    .mobile-menu{display:none}
+    .burger{display:none !important}
+    .lightbox{display:none}
+    .scroll-cue{display:none}
+  </style>
+</noscript>
+
+<script>
+/* ============================================================
+   ELIAS HAIR DESIGN — interações
+   Número abaixo conferido no Google Maps (somente dígitos,
+   com DDI + DDD): ex. 5567996532542
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var WA_NUMBER = '5567996532542';
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+  root.classList.remove('no-js');
+  root.classList.add('js');
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* ---------------- header / progresso / voltar ao topo ---------------- */
+  var header = document.getElementById('siteHeader');
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  var heroImg = document.getElementById('heroImg');
+
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      var y = window.scrollY || window.pageYOffset;
+      header.classList.toggle('is-scrolled', y > 30);
+
+      var docH = document.documentElement.scrollHeight - window.innerHeight;
+      progress.style.width = (docH > 0 ? Math.min(100, (y / docH) * 100) : 0) + '%';
+
+      toTop.classList.toggle('is-visible', y > 600);
+
+      if (heroImg && !reduceMotion && window.innerWidth > 820) {
+        heroImg.style.transform = 'scale(1.06) translateY(' + Math.min(y * 0.1, 70) + 'px)';
+      }
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+  });
+
+  /* ---------------- menu mobile ---------------- */
+  var burger = document.getElementById('burger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  var mLinks = mobileMenu.querySelectorAll('a.m-link');
+
+  function setMenu(open) {
+    burger.classList.toggle('is-open', open);
+    mobileMenu.classList.toggle('is-open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    mobileMenu.setAttribute('aria-hidden', String(!open));
+    document.body.classList.toggle('menu-open', open);
+  }
+  burger.addEventListener('click', function () {
+    setMenu(!mobileMenu.classList.contains('is-open'));
+  });
+  mLinks.forEach(function (link) {
+    link.addEventListener('click', function () { setMenu(false); });
+  });
+
+  /* ---------------- link ativo no menu ---------------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  if ('IntersectionObserver' in window && sections.length) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach(function (a) {
+          a.classList.toggle('is-active', a.getAttribute('href') === '#' + entry.target.id);
+        });
+      });
+    }, { rootMargin: '-42% 0px -52% 0px', threshold: 0 });
+    sections.forEach(function (s) { spy.observe(s); });
+  }
+
+  /* ---------------- reveal on scroll ---------------- */
+  var revealEls = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    var reveal = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          reveal.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    revealEls.forEach(function (el) { reveal.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+  }
+
+  /* ---------------- galeria + lightbox ---------------- */
+  var items = Array.prototype.slice.call(document.querySelectorAll('.g-item'));
+  var lightbox = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbCap = document.getElementById('lbCap');
+  var lbCount = document.getElementById('lbCount');
+  var lbClose = document.getElementById('lbClose');
+  var lbPrev = document.getElementById('lbPrev');
+  var lbNext = document.getElementById('lbNext');
+  var current = 0;
+  var lastFocus = null;
+
+  function renderLb(i) {
+    var item = items[i];
+    var img = item.querySelector('img');
+    lbImg.src = item.getAttribute('data-full');
+    lbImg.alt = img ? img.alt : '';
+    lbCap.textContent = item.getAttribute('data-cap');
+    lbCount.textContent = String(i + 1).padStart(2, '0') + ' / ' + String(items.length).padStart(2, '0');
+  }
+  function openLb(i) {
+    current = i;
+    lastFocus = document.activeElement;
+    renderLb(i);
+    lightbox.classList.add('is-open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('lightbox-open');
+    lbClose.focus({ preventScroll: true });
+  }
+  function closeLb() {
+    lightbox.classList.remove('is-open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('lightbox-open');
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+  function stepLb(dir) {
+    current = (current + dir + items.length) % items.length;
+    renderLb(current);
+  }
+  items.forEach(function (item, i) {
+    item.addEventListener('click', function () { openLb(i); });
+  });
+  lbClose.addEventListener('click', closeLb);
+  lbPrev.addEventListener('click', function () { stepLb(-1); });
+  lbNext.addEventListener('click', function () { stepLb(1); });
+  lightbox.addEventListener('click', function (e) {
+    if (e.target === lightbox) closeLb();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!lightbox.classList.contains('is-open')) return;
+    if (e.key === 'Escape') { closeLb(); }
+    if (e.key === 'ArrowLeft') { stepLb(-1); }
+    if (e.key === 'ArrowRight') { stepLb(1); }
+    if (e.key === 'Tab') {
+      var focusables = [lbClose, lbPrev, lbNext];
+      var idx = focusables.indexOf(document.activeElement);
+      e.preventDefault();
+      focusables[(idx + (e.shiftKey ? focusables.length - 1 : 1)) % focusables.length].focus();
+    }
+  });
+
+  /* ---------------- depoimentos ---------------- */
+  var track = document.getElementById('qTrack');
+  var slides = Array.prototype.slice.call(track.children);
+  var dotsWrap = document.getElementById('qDots');
+  var qIndex = 0;
+  var qTimer = null;
+
+  function dotFor(i) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'q-dot';
+    b.setAttribute('aria-label', 'Ir para a avaliação ' + (i + 1));
+    b.setAttribute('aria-current', 'false');
+    b.addEventListener('click', function () { goQuote(i, true); });
+    dotsWrap.appendChild(b);
+    return b;
+  }
+  var dots = slides.map(function (_, i) { return dotFor(i); });
+
+  function goQuote(i, manual) {
+    qIndex = (i + slides.length) % slides.length;
+    track.style.transform = 'translateX(' + (-qIndex * 100) + '%)';
+    dots.forEach(function (d, di) {
+      d.classList.toggle('is-active', di === qIndex);
+      d.setAttribute('aria-current', String(di === qIndex));
+    });
+    if (manual) restartAuto();
+  }
+  function restartAuto() {
+    stopAuto();
+    if (reduceMotion) return;
+    qTimer = window.setInterval(function () { goQuote(qIndex + 1, false); }, 8000);
+  }
+  function stopAuto() {
+    if (qTimer) { window.clearInterval(qTimer); qTimer = null; }
+  }
+  document.getElementById('qPrev').addEventListener('click', function () { goQuote(qIndex - 1, true); });
+  document.getElementById('qNext').addEventListener('click', function () { goQuote(qIndex + 1, true); });
+
+  var slider = document.getElementById('quoteSlider');
+  ['mouseenter', 'focusin'].forEach(function (evt) { slider.addEventListener(evt, stopAuto); });
+  ['mouseleave', 'focusout'].forEach(function (evt) { slider.addEventListener(evt, restartAuto); });
+
+  var touchX = null;
+  slider.addEventListener('pointerdown', function (e) { touchX = e.clientX; }, { passive: true });
+  slider.addEventListener('pointerup', function (e) {
+    if (touchX === null) return;
+    var dx = e.clientX - touchX;
+    if (Math.abs(dx) > 45) goQuote(qIndex + (dx < 0 ? 1 : -1), true);
+    touchX = null;
+  }, { passive: true });
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) stopAuto(); else restartAuto();
+  });
+
+  goQuote(0, false);
+  restartAuto();
+
+  /* ---------------- formulário → WhatsApp ---------------- */
+  var form = document.getElementById('bookForm');
+  var statusEl = document.getElementById('formStatus');
+  var nomeEl = document.getElementById('f-nome');
+  var whatsEl = document.getElementById('f-whats');
+  var servicoEl = document.getElementById('f-servico');
+  var dataEl = document.getElementById('f-data');
+  var periodoEl = document.getElementById('f-periodo');
+  var obsEl = document.getElementById('f-obs');
+
+  function maskPhone(value) {
+    var d = value.replace(/\D/g, '').slice(0, 11);
+    if (!d) return '';
+    if (d.length <= 2) return '(' + d;
+    var a = d.slice(0, 2);
+    var rest = d.slice(2);
+    if (rest.length <= 4) return '(' + a + ') ' + rest;
+    if (rest.length <= 8) return '(' + a + ') ' + rest.slice(0, 4) + '-' + rest.slice(4);
+    return '(' + a + ') ' + rest.slice(0, 5) + '-' + rest.slice(5);
+  }
+  whatsEl.addEventListener('input', function () {
+    whatsEl.value = maskPhone(whatsEl.value);
+  });
+
+  var today = new Date();
+  today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  dataEl.min = today.toISOString().slice(0, 10);
+
+  function fmtDateBR(iso) {
+    if (!iso) return '';
+    var p = iso.split('-');
+    return p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : iso;
+  }
+
+  function markError(el, bad) {
+    if (bad) el.setAttribute('aria-invalid', 'true');
+    else el.removeAttribute('aria-invalid');
+  }
+  [nomeEl, whatsEl, servicoEl, dataEl].forEach(function (el) {
+    ['input', 'change'].forEach(function (evt) {
+      el.addEventListener(evt, function () { markError(el, false); });
+    });
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var bad = [];
+    if (!nomeEl.value.trim()) bad.push(nomeEl);
+    if (whatsEl.value.replace(/\D/g, '').length < 10) bad.push(whatsEl);
+    if (!servicoEl.value) bad.push(servicoEl);
+    if (!dataEl.value) bad.push(dataEl);
+
+    if (bad.length) {
+      bad.forEach(function (el) { markError(el, true); });
+      statusEl.textContent = 'Confira os campos destacados para continuar.';
+      statusEl.classList.add('is-visible', 'is-error');
+      bad[0].focus();
+      return;
+    }
+    markError(nomeEl, false); markError(whatsEl, false);
+    markError(servicoEl, false); markError(dataEl, false);
+
+    var linhas = [
+      'Olá! Gostaria de agendar um horário na Elias Hair Design.',
+      '',
+      'Nome: ' + nomeEl.value.trim(),
+      'WhatsApp: ' + whatsEl.value,
+      'Serviço: ' + servicoEl.value,
+      'Data desejada: ' + fmtDateBR(dataEl.value),
+      'Período: ' + periodoEl.value
+    ];
+    if (obsEl.value.trim()) linhas.push('Observações: ' + obsEl.value.trim());
+    linhas.push('', 'Enviado pelo site.');
+
+    var url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(linhas.join('\n'));
+    statusEl.textContent = 'Tudo certo! Abrindo o WhatsApp com a sua mensagem…';
+    statusEl.classList.add('is-visible');
+    statusEl.classList.remove('is-error');
+    window.open(url, '_blank', 'noopener');
+  });
+
+  /* ---------------- fechar menu com Esc / resize ---------------- */
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && mobileMenu.classList.contains('is-open')) {
+      setMenu(false);
+      burger.focus();
+    }
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 1080 && mobileMenu.classList.contains('is-open')) setMenu(false);
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Elias Hair Design",
+  "description": "Salão de beleza em Dourados/MS: corte, coloração, mechas, tratamentos capilares, escova, penteados e barbearia.",
+  "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80",
+  "telephone": "+55-67-99653-2542",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Mozart Calheiros, 2245 - Conj. Hab. Izidro Pedroso",
+    "postalCode": "79840-508",
+    "addressLocality": "Dourados",
+    "addressRegion": "MS",
+    "addressCountry": "BR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -22.2405876, "longitude": -54.7911484 },
+  "hasMap": "https://www.google.com/maps/place/Elias+Hair+Design/@-22.2405876,-54.7911484,17z/data=!3m1!4b1!4m6!3m5!1s0x9489a9ba784be0ad:0x5439d60514cfeedb!8m2!3d-22.2405876!4d-54.7911484!16s%2Fg%2F11wq3c4qg_",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "08:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "08:00", "closes": "18:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "08:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "08:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "19:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/hairdesigncosta"]
+}
+</script>
+</body>
+</html>
